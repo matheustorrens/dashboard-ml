@@ -1,0 +1,34 @@
+# Arquivos de ambiente e credenciais
+.env
+.env.local
+.env.production
+
+# Cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/
+
+# Dados temporários
+teste_*
+*_backup*
+
+# Dependências locais
+venv/
+env/
+ENV/

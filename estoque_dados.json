@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "nome_produto": "Fita Isolante Imperial Classe C Preta 18MMX10M HB004236020 3M",
+    "data_compra": "2025-09-20",
+    "data_chegada": "2025-09-25",
+    "valor_unitario": 3.23,
+    "unidades_compradas": 50,
+    "frete_total": 19.38,
+    "valor_total": 240.78,
+    "observacoes": "",
+    "data_cadastro": "2025-09-21 01:57:38"
+  },
+  {
+    "id": 2,
+    "nome_produto": "Fita Isolante Imperial Classe C Preta 18MMX20M HB004216360 3M",
+    "data_compra": "2025-09-20",
+    "data_chegada": "2025-09-25",
+    "valor_unitario": 5.99,
+    "unidades_compradas": 10,
+    "frete_total": 19.38,
+    "valor_total": 59.9,
+    "observacoes": "",
+    "data_cadastro": "2025-09-21 01:58:51"
+  }
+]
